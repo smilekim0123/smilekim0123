@@ -1,6 +1,6 @@
 # Hi, I'm Molly(Shogun) Kim 👋
 
-I'm a Statistics & Data Science student at the **UCLA**, expecting to graduate in **2027**.
+I'm a Statistics & Data Science student at the **UCLA**, expecting to graduate in **2026**.
 
 I'm interested in **machine learning, natural language processing, statistical modeling, and data analytics**. I enjoy exploring how data can help us understand real-world patterns and support better decisions, and I'm always looking to deepen my technical skills through hands-on projects and research.
 
