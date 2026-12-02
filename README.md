@@ -1,4 +1,4 @@
-# Hi, I'm Molly(Shogun) Kim 👋
+# Hi, I'm Molly(Sohyun) Kim 👋
 
 I'm a Statistics & Data Science student at the **UCLA**, expecting to graduate in **2026**.
 
